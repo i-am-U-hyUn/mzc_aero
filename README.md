@@ -42,7 +42,12 @@
 | 9 | **자연어 채팅** | 위 모든 기능을 대화형으로 호출 |
 
 ---
+## 데모영상
 
+https://github.com/user-attachments/assets/687ff2cd-26cc-458a-90d4-41db30cffa3d
+
+
+---
 ## 스크린샷
 
 > 바탕화면 우측에 상주하는 Aero 캐릭터 창  
